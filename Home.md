@@ -1,29 +1,22 @@
-Customisable Mass Stay In Touch - Functional / Technical Solution Design
-========================================================================
-
-Version 0.5 [Working Draft] 03 July 2014
-
-Prepared By: Manu Erwin - Senior Program Architect (Salesforce.com)
-
 Executive Summary
-===================
+=================
 Project Overview
---------------------
+----------------
 There are no apps (that I could find) on AppExchange that enable configurable/customisable Mass Stay In Touch (MSIT), nor is Salesforce Product Management planning on updating the current functionality anytime soon due to a general 8% response on Stay In Touch requests. The only app with promise is a managed package (Contact Update Request) that only works for single stay in touch functionality. The publisher has been asked if they are considering a mass version, however no response has been received at date of writing.
 
 Document Purpose
---------------------
+----------------
 This document will describe the desired high level processes for customisable Mass Stay In Touch functionality and define how these processes will be enabled in Salesforce.  This document will also serve as the basis for setting up and configuring Salesforce per the requirements. As build of the system progresses, certain aspects of
 design may evolve and will be reflected in this document as the As-Built solution guide.
 
 High Level Requirements
-=========================
+=======================
 High Level Requirement 1 - Internal User Selects Recipients
----------------------------------------------------------------
+-----------------------------------------------------------
 The internal user should be able to multi select a list of recipients.
 
 High Level Requirement 2 - Internal User Adjusts Email Content and Sends
-----------------------------------------------------------------------------
+------------------------------------------------------------------------
 The user should be shown a page where they can adjust the text content of the email subject, the text content of the body of the Stay In Touch email, view the list of fields that will be displayed to the recipient, and adjust the text content of their email signature.
 
 They can optionally tick a checkbox to be bcc’d on one of the emails.
@@ -39,38 +32,38 @@ They should be shown the number of contacts who will be emailed.
 If possible they should be shown the number of emails left that can be sent based on org governor limits. Note: if the limit has been exceeded, the page should only display a message to that effect, advising the user to check back later and/or contact their system administrator.
 
 High Level Requirement 3a - External User Reviews Email Message
--------------------------------------------------------------------
+---------------------------------------------------------------
 The recipient should receive an email with the content specified by the internal user, as well as a list of field names with existing values as well as brackets for empty values e.g., The recipient should be able to indicate either that there are no changes to the information, or that they wish to update information. Both options navigate the recipient to a web page where they either update and submit details, or see a message thanking them for their confirmation of no change.
 
 High Level Requirement 3b - External User Reviews, Updates, and Submits Changes
------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
 If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
 
 High Level Requirement 4 - Internal User Notified Of Change
----------------------------------------------------------------
+-----------------------------------------------------------
 If the recipient advises no changes, the internal user should be notified by email that no changes were made. If the recipient submits changes, the internal user should be notified by email that changes were made, including the optional message, as well as the old and new field values.
 
 Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to show the differences.
 
 High Level Requirement 5 - System Cleans Up Data
-----------------------------------------------------
+------------------------------------------------
 The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.
 
 High Level Requirement 6 - Security
----------------------------------------
+-----------------------------------
 Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.
 
 Security and Access
-=====================
+===================
 Salesforce controls data visibility and functional access through configuration of five main sharing and security components:
 The sections below detail the settings for each one of these items for MSIT ’s specific needs.
 
 Organisation-Wide Sharing Model
------------------------------------
+-------------------------------
 Note: The custom Stay In Touch object will inherit the default OWD of the parent Contact object in the target org due to the Master/Detail relationship.
 
 Role Hierarchy
-------------------
+--------------
 No implementation considerations.
 
 Sharing Rules
@@ -78,7 +71,7 @@ Sharing Rules
 No implementation considerations.
 
 Profiles
-------------
+--------
 No implementation considerations.
 
 Permission Sets
