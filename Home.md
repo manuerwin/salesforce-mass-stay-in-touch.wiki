@@ -95,6 +95,7 @@ No implementation considerations.
 
 Object Model
 ============
+![Object Model](https://github.com/manuerwin/salesforce-mass-stay-in-touch/blob/master/Customisable%20Mass%20Stay%20In%20Touch%20-%20ERD.png)
 
 Account
 =======
