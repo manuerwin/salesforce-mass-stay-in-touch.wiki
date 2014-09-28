@@ -101,9 +101,8 @@ Contacts are records of information about the people with whom an organisation i
 
 Fields
 ------
-Field Label Field Name Field Type Details Comments Last MSIT Request Result Last\_MSIT\_Request\_Result\_\_c Picklist Picklist Values:
+Field Label Field Name Field Type Details Comments Last MSIT Request Result Last_MSIT_Request_Result__c Picklist Picklist Values:
 Changed No Change
-
 Help Text: Result of the last MSIT request Result of the last MSIT request. Notification workflow to requesting user is based on values of this field.
 
 Record Types and Page Layouts
@@ -159,9 +158,10 @@ system admin once installed in the target org.
 
 Key Design Decisions
 --------------------
-In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record; Last MSIT
-Request Result (picklist) Last MSIT Sent Datetime Last MSIT Response
-Datetime
+In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record;
+* Last MSIT Request Result (picklist)
+* Last MSIT Sent Datetime
+* Last MSIT Response Datetime
 
 Stay In Touch Request (custom)
 ==============================
@@ -173,7 +173,7 @@ Object Setting Value Comments Label Stay In Touch Request
 
 Plural Label Stay In Touch Requests
 
-Name Stay\_In\_Touch\_Request\_\_c
+Name Stay_In_Touch_Request__c
 
 Context-Sensitive Help Setting Open standard Help & Training
 
@@ -188,7 +188,7 @@ Fields
 Field Label Field Name Field Type Details Comments Stay In Touch Ref
 Name Auto-Number SIT-{0000}
 
-Contact Contact\_\_c Master-Detail (Contact) Related List Label: Stay In
+Contact Contact__c Master-Detail (Contact) Related List Label: Stay In
 Touch Requests Help Text: The parent Contact record for this SIT Sharing
 Setting: Read/Write Not reparentable
 
@@ -219,53 +219,65 @@ Action Name Description Object Field to Update Update Value
 ### Workflow Actions - Email Alerts
 Description Email Template name Object
 
-Visualforce Page - MSIT\_AdjustEmailAndSend
+Visualforce Page - MSIT_AdjustEmailAndSend
 -------------------------------------------
-Requirements: 2 - Internal User Adjusts Email Content and Sends
+Requirements:
+* 2 - Internal User Adjusts Email Content and Sends
 
 Obtain email template id from Custom Setting “MSIT Settings”.
 
-Apex Class - MSIT\_AdjustEmailAndSend\_ExCon
+Apex Class - MSIT_AdjustEmailAndSend_ExCon
 --------------------------------------------
-Requirements 2 - Internal User Adjusts Email Content and Sends 3a -
-External User Reviews Email Message An Apex Class (for use as an
-Extension Controller) is needed to: support the Visualforce page; send
-the emails; provide errors back to the internal user; create Stay In
-Touch records; and optionally to create Tasks for the Contacts; and
-optionally to bcc the user on one of the emails.
+Requirements
+* 2 - Internal User Adjusts Email Content and Sends
+* 3a - External User Reviews Email Message
+An Apex Class (for use as an Extension Controller) is needed to:
+* support the Visualforce page;
+* send the emails;
+* provide errors back to the internal user;
+* create Stay In Touch records;
+* and optionally to create Tasks for the Contacts;
+* and optionally to bcc the user on one of the emails.
 
 ### Single vs Mass Email Considerations
 Area Single Email Mass Email Comments Max \# of emails 100 email addresses per email 250 record ids per email
 
 Change stay in touch note User can change, however this requires coding the plain text and html email message User cannot change on page, would need to change email template Email template is better as configuration, however downside that Stay In Touch note not customisable per user.
 
-Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text. Feature enhancement Allow user to make and choose their own templates [a] [b]
+Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text.
+
+#### Feature enhancement
+* Allow user to make and choose their own templates
 
 Force.com Site - Mass Stay In Touch
 -----------------------------------
-Requirements: 3b - External User Reviews, Updates, and Submits Changes
+Requirements:
+* 3b - External User Reviews, Updates, and Submits Changes
 
-Visualforce Page - MSIT\_RespondAndSubmit
+Visualforce Page - MSIT_RespondAndSubmit
 -----------------------------------------
-Requirements: 3b - External User Reviews, Updates, and Submits Changes
-If the recipient indicates no changes, they should be shown a web page
-with a thank you message. If however they have indicated that changes
-are needed, they should be shown a web page that: Advises changes will
-be notified to the internal user’s email Displays a list of fields with
-values Allows them to enter a message to the internal user Allows them
-to submit the changes Shows them the thank you message
+Requirements:
+* 3b - External User Reviews, Updates, and Submits Changes
+If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
+* Advises changes will be notified to the internal user’s email
+* Displays a list of fields with values
+* Allows them to enter a message to the internal user
+* Allows them to submit the changes
+* Shows them the thank you message
 
-Batch Apex - MSIT\_Data\_Delete
+Batch Apex - MSIT_Data_Delete
 -------------------------------
-Requirements: 6 - System Cleans Up Data Batch Apex is needed that will:
-●      delete all Processed SIT records ●      delete all Pending
-records older than a custom setting number of days value ●      delete
-all Unanswered records older than a custom setting number of days value
-●      email (per a custom setting email value) a summary of the job  
+Requirements:
+* 6 - System Cleans Up Data
+Batch Apex is needed that will:
+* delete all Processed SIT records
+* delete all Pending records older than a custom setting number of days value
+* delete all Unanswered records older than a custom setting number of days value
+* email (per a custom setting email value) a summary of the job  
 
 Custom Setting - MSIT Settings
 ------------------------------
-Requirements: 2 - Internal User Adjusts Email and Sends
+Requirements:2 - Internal User Adjusts Email and Sends
 
 Custom Setting Name: MSIT Settings
 
@@ -299,10 +311,10 @@ Document Change Control Log
 ---------------------------
 Note: the version of this document is intended to be synchronised with the current “release” of the system.
 
-Date Author Release Change Reference 14 January 2014 \>\> 23 April 2014
-Manu Erwin 0.1 \>\> 0.4 Working  draft 2014 Manu Erwin
+| Date | Author | Release  | Change Reference |
+| --- | --- | --- | --- |
+| 14 January 2014 >> 23 April 2014 | Manu Erwin | 0.1 >> 0.4 | Working draft |
 
 Contributors, Reviewers, and Approvers
 --------------------------------------
-
-Name Role Team Manu Erwin Senior Program Architect salesforce.com
+* Manu Erwin - Senior Program Architect - salesforce.com
