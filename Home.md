@@ -169,28 +169,22 @@ Custom object. The Stay In Touch custom object contains all information pertaini
 
 Object Details
 --------------
-Object Setting Value Comments Label Stay In Touch Request
-
-Plural Label Stay In Touch Requests
-
-Name Stay_In_Touch_Request__c
-
-Context-Sensitive Help Setting Open standard Help & Training
-
-Allow Reports Yes
-
-Allow Activities Yes
-
-Track Field History Yes
+Object Setting | Value | Comments
+Label | Stay In Touch Request |
+Plural Label | Stay In Touch Requests |
+Name | Stay_In_Touch_Request__c |
+Context-Sensitive Help Setting | Open standard Help & Training |
+Allow Reports | Yes |
+Allow Activities | Yes |
+Track Field History | Yes |
 
 Fields
 ------
-Field Label Field Name Field Type Details Comments Stay In Touch Ref
-Name Auto-Number SIT-{0000}
-
-Contact Contact__c Master-Detail (Contact) Related List Label: Stay In
+Field Label | Field Name | Field Type | Details | Comments |
+Stay In Touch Ref | Name | Auto-Number | SIT-{0000} |
+Contact | Contact__c | Master-Detail (Contact) | Related List Label: Stay In
 Touch Requests Help Text: The parent Contact record for this SIT Sharing
-Setting: Read/Write Not reparentable
+Setting: Read/Write Not reparentable |
 
 Record Types and Page Layouts
 -----------------------------
@@ -211,13 +205,13 @@ Workflow
 Requirements: XXX
 
 ### Workflow Rules
-Rule Name Evaluation Criteria Rule Criteria Description Workflow Action
+Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action |
 
 ### Workflow Actions - Field Updates
-Action Name Description Object Field to Update Update Value
+Action Name | Description | Object | Field to Update | Update Value |
 
 ### Workflow Actions - Email Alerts
-Description Email Template name Object
+Description | Email Template Name | Object |
 
 Visualforce Page - MSIT_AdjustEmailAndSend
 -------------------------------------------
@@ -240,9 +234,9 @@ An Apex Class (for use as an Extension Controller) is needed to:
 * and optionally to bcc the user on one of the emails.
 
 ### Single vs Mass Email Considerations
-Area Single Email Mass Email Comments Max \# of emails 100 email addresses per email 250 record ids per email
-
-Change stay in touch note User can change, however this requires coding the plain text and html email message User cannot change on page, would need to change email template Email template is better as configuration, however downside that Stay In Touch note not customisable per user.
+Area | Single Email | Mass Email | Comments |
+Max \# of emails | 100 email addresses per email | 250 record ids per email |
+Change stay in touch note | User can change, however this requires coding the plain text and html email message | User cannot change on page, would need to change email template | Email template is better as configuration, however downside that Stay In Touch note not customisable per user. |
 
 Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text.
 
@@ -281,9 +275,9 @@ Requirements:2 - Internal User Adjusts Email and Sends
 
 Custom Setting Name: MSIT Settings
 
-Field Name Field Type Value Notes Create Activity Record Checkbox False
-(Default) If value is true, forces creation of related Stay In Touch
-activity records
+Field Name | Field Type | Value | Notes |
+Create Activity Record | Checkbox | False (Default) | If value is true, forces creation of related Stay In Touch
+activity records |
 
 Key Design Decisions
 --------------------
