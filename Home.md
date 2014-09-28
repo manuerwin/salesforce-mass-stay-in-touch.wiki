@@ -101,9 +101,9 @@ Contacts are records of information about the people with whom an organisation i
 
 Fields
 ------
-Field Label Field Name Field Type Details Comments Last MSIT Request Result Last_MSIT_Request_Result__c Picklist Picklist Values:
-Changed No Change
-Help Text: Result of the last MSIT request Result of the last MSIT request. Notification workflow to requesting user is based on values of this field.
+Field Label | Field Name | Field Type | Details | Comments
+--- | --- | --- | --- | ---
+Last MSIT Request Result | Last_MSIT_Request_Result__c | Picklist | Picklist Values (Changed, No Change). Help Text "Result of the last MSIT request" | Result of the last MSIT request. Notification workflow to requesting user is based on values of this field.
 
 Record Types and Page Layouts
 -----------------------------
