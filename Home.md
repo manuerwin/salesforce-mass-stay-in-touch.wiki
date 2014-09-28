@@ -30,25 +30,25 @@ They should be shown the number of contacts who will be emailed.
 
 If possible they should be shown the number of emails left that can be sent based on org governor limits. Note: if the limit has been exceeded, the page should only display a message to that effect, advising the user to check back later and/or contact their system administrator.
 
-High Level Requirement 3a - External User Reviews Email Message
+High Level Requirement 3 - External User Reviews Email Message
 ---------------------------------------------------------------
 The recipient should receive an email with the content specified by the internal user, as well as a list of field names with existing values as well as brackets for empty values e.g., The recipient should be able to indicate either that there are no changes to the information, or that they wish to update information. Both options navigate the recipient to a web page where they either update and submit details, or see a message thanking them for their confirmation of no change.
 
-High Level Requirement 3b - External User Reviews, Updates, and Submits Changes
+High Level Requirement 4 - External User Reviews, Updates, and Submits Changes
 -------------------------------------------------------------------------------
 If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
 
-High Level Requirement 4 - Internal User Notified Of Change
+High Level Requirement 5 - Internal User Notified Of Change
 -----------------------------------------------------------
 If the recipient advises no changes, the internal user should be notified by email that no changes were made. If the recipient submits changes, the internal user should be notified by email that changes were made, including the optional message, as well as the old and new field values.
 
 Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to show the differences.
 
-High Level Requirement 5 - System Cleans Up Data
+High Level Requirement 6 - System Cleans Up Data
 ------------------------------------------------
 The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.
 
-High Level Requirement 6 - Security
+High Level Requirement 7 - Security
 -----------------------------------
 Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.
 
