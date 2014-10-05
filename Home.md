@@ -10,11 +10,11 @@ design may evolve and will be reflected in this document as the As-Built solutio
 
 High Level Requirements
 =======================
-High Level Requirement 1 - Internal User Selects Recipients
+EPIC - Internal User Selects Recipients
 -----------------------------------------------------------
 The internal user should be able to multi select a list of recipients.
 
-High Level Requirement 2 - Internal User Adjusts Email Content and Sends
+EPIC - Internal User Adjusts Email Content and Sends
 ------------------------------------------------------------------------
 The user should be shown a page where they can adjust the text content of the email subject, the text content of the body of the Stay In Touch email, view the list of fields that will be displayed to the recipient, and adjust the text content of their email signature.
 
@@ -30,15 +30,15 @@ They should be shown the number of contacts who will be emailed.
 
 If possible they should be shown the number of emails left that can be sent based on org governor limits. Note: if the limit has been exceeded, the page should only display a message to that effect, advising the user to check back later and/or contact their system administrator.
 
-High Level Requirement 3 - External User Reviews Email Message
+EPIC - External User Reviews Email Message
 ---------------------------------------------------------------
 The recipient should receive an email with the content specified by the internal user, as well as a list of field names with existing values as well as brackets for empty values e.g., The recipient should be able to indicate either that there are no changes to the information, or that they wish to update information. Both options navigate the recipient to a web page where they either update and submit details, or see a message thanking them for their confirmation of no change.
 
-High Level Requirement 4 - External User Reviews, Updates, and Submits Changes
+EPIC - External User Reviews, Updates, and Submits Changes
 -------------------------------------------------------------------------------
 If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
 
-High Level Requirement 5 - Internal User Notified Of Change
+EPIC - Internal User Notified Of Change
 -----------------------------------------------------------
 If the recipient advises no changes, the internal user should be notified by email that no changes were made. If the recipient submits changes, the internal user should be notified by email that changes were made, including the optional message, as well as the old and new field values.
 
