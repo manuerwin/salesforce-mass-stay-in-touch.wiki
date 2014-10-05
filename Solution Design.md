@@ -44,11 +44,11 @@ If the recipient advises no changes, the internal user should be notified by ema
 
 Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to show the differences.
 
-High Level Requirement 6 - System Cleans Up Data
+EPIC - System Cleans Up Data
 ------------------------------------------------
 The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.
 
-High Level Requirement 7 - Security
+EPIC - Security
 -----------------------------------
 Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.
 
