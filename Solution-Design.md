@@ -16,7 +16,8 @@ The internal user should be able to multi select a list of recipients.
 
 EPIC - Internal User Adjusts Email Content and Sends
 ------------------------------------------------------------------------
-The user should be shown a page where they can adjust the text content of the email subject, the text content of the body of the Stay In Touch email, view the list of fields that will be displayed to the recipient, and adjust the text content of their email signature.
+The user should be shown a page where they can choose the Email Template that will be used for the mass email.
+Note: they will need to adjust the text content of the email subject, the text content of the body of the Stay In Touch email, view the list of fields that will be displayed to the recipient, and adjust the text content of their email signature in this Email Template ahead of time.
 
 They can optionally tick a checkbox to be bcc’d on one of the emails.
 
