@@ -47,25 +47,7 @@ The system should be able to remove SIT records that are no longer needed in acc
 Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.
 
 # Security and Access
-Salesforce controls data visibility and functional access through configuration of five main sharing and security components:
-The sections below detail the settings for each one of these items for MSIT’s specific needs.
-
-## Organisation-Wide Sharing Model
-No implementation considerations.
-
-## Role Hierarchy
-No implementation considerations.
-
-## Sharing Rules
-No implementation considerations.
-
-## Profiles
-No implementation considerations.
-
-## Permission Sets
-No implementation considerations.
-
-## Public Groups
+Salesforce controls data visibility and functional access through configuration of five main sharing and security components.
 No implementation considerations.
 
 ## Security Session Settings & Network Access
@@ -77,11 +59,6 @@ There are no implementation considerations for Account.
 
 # Contact
 Contacts are records of information about the people with whom an organisation interacts with.
-
-## Fields
-Field Label | Field Name | Field Type | Details | Comments
---- | --- | --- | --- | ---
-Last MSIT Request Result | Last_MSIT_Request_Result__c | Picklist | Picklist Values (Changed, No Change). Help Text "Result of the last MSIT request" | Result of the last MSIT request. Notification workflow to the requesting user is based on values of this field.
 
 ## Record Types and Page Layouts
 No Contact record types are needed for MSIT functionality.
@@ -120,11 +97,12 @@ The following simple text email templates have been created to
 facilitate the MSIT functionality:
 * Stay In Touch – notify no change (Folder: Mass Stay In Touch Emails)
 * Stay In Touch – notify change (Folder: Mass Stay In Touch Emails)
+
 Note: they can be updated by a system admin once installed in the target org.
 
 ## Key Design Decisions
 In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record;
-* Last MSIT Request Result (picklist)
+* Last MSIT Request Result (picklist) - Notification workflow to the requesting user is based on values of this field.
 * Last MSIT Sent Datetime
 * Last MSIT Response Datetime
 
