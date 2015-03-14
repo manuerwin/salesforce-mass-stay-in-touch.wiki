@@ -107,29 +107,23 @@ Requirements:
 * 4 - Internal User Notified Of Change
 
 ### Workflow Rules
-Rule Name Evaluation Criteria Rule Criteria Description Workflow Action
-Stay In Touch – no changes “Last MSIT Request Result” field equals “No
-Change”   If the recipient advises no changes, the internal user should
-be notified by email that no changes were made. Email Alert - “Stay In
-Touch – notify no change” Stay In Touch - changed “Last MSIT Request
-Result” field equals “Changed”
-
-If changes occurred as a result of a MSIT request, the internal user should be notified by email. Email Alert - “Stay In Touch – notify change”
-
-### Workflow Actions - Field Updates
-Action Name Description Object Field to Update Update Value
+Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action
+--- | --- | --- | --- | ---
+Stay In Touch – no changes | Evaluate the rule when a record is created, and any time it’s edited to subsequently meet criteria | “Last MSIT Request Result” field equals “No Change” | If the recipient advises no changes, the internal user should be notified by email that no changes were made. | Email Alert - “Mass Stay In Touch - notify Contact Owner no changes made”
+Stay In Touch – changes made | Evaluate the rule when a record is created, and any time it’s edited to subsequently meet criteria | “Last MSIT Request Result” field equals “Changed” | If changes occurred as a result of a MSIT request, the internal user should be notified by email. | Email Alert - “Mass Stay In Touch - notify Contact Owner changes made”
 
 ### Workflow Actions - Email Alerts
-Description Email Template name Object Stay In Touch – notify no change
-Stay In Touch – notify no change Contact Stay In Touch – notify change
-Stay In Touch – notify change Contact
+Description | From Email Address | Recipients | Email Template
+--- | --- | --- | ---
+Mass Stay In Touch - notify Contact Owner changes made | Current User's email address | Contact Owner | Stay In Touch – notify changes
+Mass Stay In Touch - notify Contact Owner no changes made | Current User's email address | Contact Owner | Stay In Touch – notify no change
 
 ### Email Templates
 The following simple text email templates have been created to
-facilitate the MSIT functionality: Stay In Touch – notify no change
-(Folder: Mass Stay In Touch Emails) Stay In Touch – notify change
-(Folder: Mass Stay In Touch Emails) Note: they can be updated by a
-system admin once installed in the target org.
+facilitate the MSIT functionality:
+* Stay In Touch – notify no change (Folder: Mass Stay In Touch Emails)
+* Stay In Touch – notify change (Folder: Mass Stay In Touch Emails)
+Note: they can be updated by a system admin once installed in the target org.
 
 ## Key Design Decisions
 In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record;
@@ -173,10 +167,6 @@ Requirements: XXX
 
 ### Workflow Rules
 Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action |
-
-### Workflow Actions - Field Updates
-Action Name | Description | Object | Field to Update | Update Value
---- | --- | --- | --- | ---
 
 ### Workflow Actions - Email Alerts
 Description | Email Template Name | Object |
