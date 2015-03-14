@@ -109,7 +109,7 @@ In order to facilitate reporting and MSIT List View usage, a small number of MSI
 ## Visualforce Page - MSIT_AdjustEmailAndSend
 Requirements:
 * Internal User Adjusts Email Content and Sends
-Obtain email template id from Custom Setting “MSIT Settings”.
+Obtain email template id from Custom Setting “Mass Stay In Touch Settings”.
 
 ## Apex Class - MSIT_AdjustEmailAndSend_ExCon
 Requirements
@@ -157,15 +157,16 @@ Batch Apex is needed that will:
 * delete all Unanswered records older than a custom setting number of days value
 * email (per a custom setting email value) a summary of the job  
 
-## Custom Setting - MSIT Settings
+## Custom Setting - Mass Stay In Touch Settings
 Requirements
 * Internal User Adjusts Email and Sends
 
-Custom Setting Name: MSIT Settings
+Custom Setting Name: Mass Stay In Touch Settings
 
 Field Name | Field Type | Value | Notes
 --- | --- | --- | ---
 Create Activity Record | Checkbox | False (Default) | If value is true, forces creation of related Stay In Touch activity records
+Email Template Id | Text (18) | N/A | Contains the Id of the email template used
 
 ## Key Design Decisions
 ### Option (Discarded): Visualforce Page
