@@ -48,10 +48,10 @@ Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT 
 
 # Security and Access
 Salesforce controls data visibility and functional access through configuration of five main sharing and security components:
-The sections below detail the settings for each one of these items for MSIT ’s specific needs.
+The sections below detail the settings for each one of these items for MSIT’s specific needs.
 
 ## Organisation-Wide Sharing Model
-Note: The custom Stay In Touch object will inherit the default OWD of the parent Contact object in the target org due to the Master/Detail relationship.
+No implementation considerations.
 
 ## Role Hierarchy
 No implementation considerations.
@@ -71,9 +71,6 @@ No implementation considerations.
 ## Security Session Settings & Network Access
 No implementation considerations.
 
-# Object Model
-![Object Model](https://github.com/manuerwin/salesforce-mass-stay-in-touch/blob/master/Customisable%20Mass%20Stay%20In%20Touch%20-%20ERD.png)
-
 # Account
 Accounts are records of information about businesses or organisations.
 There are no implementation considerations for Account.
@@ -84,7 +81,7 @@ Contacts are records of information about the people with whom an organisation i
 ## Fields
 Field Label | Field Name | Field Type | Details | Comments
 --- | --- | --- | --- | ---
-Last MSIT Request Result | Last_MSIT_Request_Result__c | Picklist | Picklist Values (Changed, No Change). Help Text "Result of the last MSIT request" | Result of the last MSIT request. Notification workflow to requesting user is based on values of this field.
+Last MSIT Request Result | Last_MSIT_Request_Result__c | Picklist | Picklist Values (Changed, No Change). Help Text "Result of the last MSIT request" | Result of the last MSIT request. Notification workflow to the requesting user is based on values of this field.
 
 ## Record Types and Page Layouts
 No Contact record types are needed for MSIT functionality.
@@ -99,12 +96,12 @@ No Contact validation rules are required for MSIT functionality.
 Make use of the standard list view functionality to build lists of contacts that can be targeted for Stay In Touch requests.
 
 ## Custom Tab button
-Tab Button “Mass Stay In Touch Request” with multi record selection that takes the user to the Visualforce page where they adjust the email content.
+Tab Button “Mass Stay In Touch Request” with multi record selection that takes the user to the Visualforce page where they review and confirm prior to sending the mass email to contacts.
 
 ## Workflow
 Requirements:
-* 3b - External User Reviews, Updates, and Submits Changes
-* 4 - Internal User Notified Of Change
+* External User Reviews, Updates, and Submits Changes
+* Internal User Notified Of Change
 
 ### Workflow Rules
 Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action
@@ -131,57 +128,15 @@ In order to facilitate reporting and MSIT List View usage, a small number of MSI
 * Last MSIT Sent Datetime
 * Last MSIT Response Datetime
 
-# Stay In Touch Request (custom)
-Custom object. The Stay In Touch custom object contains all information pertaining to a specific Stay In Touch request by a user to a Contact.
-
-## Object Details
-Object Setting | Value | Comments
---- | --- | ---
-Label | Stay In Touch Request |
-Plural Label | Stay In Touch Requests |
-Name | Stay_In_Touch_Request__c |
-Context-Sensitive Help Setting | Open standard Help & Training |
-Allow Reports | Yes |
-Allow Activities | Yes |
-Track Field History | Yes |
-
-## Fields
-Field Label | Field Name | Field Type | Details | Comments
---- | --- | --- | --- | ---
-Stay In Touch Ref | Name | Auto-Number | SIT-{0000} |
-Contact | Contact__c | Master-Detail (Contact) | Related List Label- Stay In Touch Requests. Help Text- The parent Contact record for this SIT. Sharing Setting- Read/Write. Not reparentable |
-
-## Record Types and Page Layouts
-No record types are needed for the default installation and a single page layout suffices to show all needed information.
-
-## Security and Sharing
-The OWD for Stay In Touch records is Controlled by the Parent object (Contact) and inherits from the role and criteria-based sharing rules that apply to the parent record.
-
-Note: Only System Admin profiles should have access to this custom object as normal users will interact with this functionality via Visualforce.
-
-## Validation Rules
-XXX
-
-## Workflow
-Requirements: XXX
-
-### Workflow Rules
-Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action |
-
-### Workflow Actions - Email Alerts
-Description | Email Template Name | Object |
---- | --- | ---
-
 ## Visualforce Page - MSIT_AdjustEmailAndSend
 Requirements:
-* 2 - Internal User Adjusts Email Content and Sends
-
+* Internal User Adjusts Email Content and Sends
 Obtain email template id from Custom Setting “MSIT Settings”.
 
 ## Apex Class - MSIT_AdjustEmailAndSend_ExCon
 Requirements
-* 2 - Internal User Adjusts Email Content and Sends
-* 3a - External User Reviews Email Message
+* Internal User Adjusts Email Content and Sends
+* External User Reviews Email Message
 An Apex Class (for use as an Extension Controller) is needed to:
 * support the Visualforce page;
 * send the emails;
@@ -203,11 +158,11 @@ Fastest and more maintainable solution is to use an email template as it provide
 
 ## Force.com Site - Mass Stay In Touch
 Requirements:
-* 3b - External User Reviews, Updates, and Submits Changes
+* External User Reviews, Updates, and Submits Changes
 
 ## Visualforce Page - MSIT_RespondAndSubmit
 Requirements:
-* 3b - External User Reviews, Updates, and Submits Changes
+* External User Reviews, Updates, and Submits Changes
 If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
 * Advises changes will be notified to the internal user’s email
 * Displays a list of fields with values
@@ -217,7 +172,7 @@ If the recipient indicates no changes, they should be shown a web page with a th
 
 ## Batch Apex - MSIT_Data_Delete
 Requirements:
-* 6 - System Cleans Up Data
+* System Cleans Up Data
 Batch Apex is needed that will:
 * delete all Processed SIT records
 * delete all Pending records older than a custom setting number of days value
@@ -226,7 +181,7 @@ Batch Apex is needed that will:
 
 ## Custom Setting - MSIT Settings
 Requirements
-* 2 - Internal User Adjusts Email and Sends
+* Internal User Adjusts Email and Sends
 
 Custom Setting Name: MSIT Settings
 
@@ -257,6 +212,7 @@ Note: the version of this document is intended to be synchronised with the curre
 Date | Author | Release  | Change Reference
 --- | --- | --- | ---
 14 January 2014 >> 23 April 2014 | Manu Erwin | 0.1 >> 0.4 | Working draft
+14 March 2015 | Manu Erwin | 0.5 | Solution change - Removing custom object for Stay In Touch Requests
 
 ## Contributors, Reviewers, and Approvers
 * Manu Erwin - Senior Program Architect - salesforce.com
