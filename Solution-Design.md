@@ -14,14 +14,14 @@ design may evolve and will be reflected in this document as the As-Built solutio
 The internal user should be able to multi select a list of recipients.
 
 ## EPIC - Internal User Adjusts Email Content and Sends
-The user should be shown a page where they can choose the Email Template that will be used for the mass email.
-Note: they will need to adjust the text content of the email subject, the text content of the body of the Stay In Touch email, view the list of fields that will be displayed to the recipient, and adjust the text content of their email signature in this Email Template ahead of time.
+The user should be shown a page where they can choose the Email Template that will be used for the mass email, as well as view the list of fields that will be displayed to the recipient.
+Note: the email template will need to be adjusted ahead of time to set the text content of the email subject, the text content of the body of the Stay In Touch email, and adjust the text content of their email signature.
 
 They can optionally tick a checkbox to be bcc’d on one of the emails.
 
 They can optionally tick a checkbox to cause each email to be stored as an activity associated to the relevant Contact. Note: this checkbox should not be shown if a custom setting to always store activities is true.
 
-As standard List View functionality does not specifically restrict based on “Do Not Contact” Contact attributes, they should be shown text at the top of the page notifying them that Contacts who have indicated they do not wish to be contacted (Email Opt Out) have been excluded.
+As standard List View functionality does not specifically restrict results based on “Do Not Contact” Contact attributes, they should be shown text at the top of the page notifying them that Contacts who have indicated they do not wish to be contacted (Email Opt Out) have been excluded.
 
 They should be shown text at the top of the page notifying them that Contacts without emails have also been excluded.
 
@@ -29,22 +29,26 @@ They should be shown the number of contacts who will be emailed.
 
 If possible they should be shown the number of emails left that can be sent based on org governor limits. Note: if the limit has been exceeded, the page should only display a message to that effect, advising the user to check back later and/or contact their system administrator.
 
+The should be shown any error messages that may occur when sending.
+
 ## EPIC - External User Reviews Email Message
-The recipient should receive an email with the content specified by the internal user, as well as a list of field names with existing values as well as brackets for empty values e.g., The recipient should be able to indicate either that there are no changes to the information, or that they wish to update information. Both options navigate the recipient to a web page where they either update and submit details, or see a message thanking them for their confirmation of no change.
+The recipient should receive an email with the content specified in the email template. The recipient should be able to click links to indicate either that there are no changes to the information, or that they wish to update information.
 
 ## EPIC - External User Reviews, Updates, and Submits Changes
-If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
+If the recipient indicates no changes, they should be shown a web page with a message thanking them for their confirmation of no changes.
+If they indicate that changes are needed, they should be shown a web page that enables them to update and submit details, as well as provide an optional message.
 
 ## EPIC - Internal User Notified Of Change
-If the recipient advises no changes, the internal user should be notified by email that no changes were made. If the recipient submits changes, the internal user should be notified by email that changes were made, including the optional message, as well as the old and new field values.
+If the recipient advises no changes, the internal user should be notified by email that no changes were made. If the recipient submits changes, the internal user should be notified by email that changes were made, including the optional message.
 
-Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to show the differences.
+Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to notify that changes were made.
+Note: track the changes via either field history or chatter tracking.
 
-## EPIC - System Cleans Up Data
-The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.
+~~## EPIC - System Cleans Up Data
+The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.~~
 
-## EPIC - Security
-Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.
+~~## EPIC - Security
+Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.~~
 
 # Security and Access
 Salesforce controls data visibility and functional access through configuration of five main sharing and security components.
