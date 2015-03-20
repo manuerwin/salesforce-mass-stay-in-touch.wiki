@@ -119,11 +119,12 @@ Obtain email template id from Custom Setting “Mass Stay In Touch Settings”.
 Requirements
 * Internal User Adjusts Email Content and Sends
 * External User Reviews Email Message
+
 An Apex Class (for use as an Extension Controller) is needed to:
 * support the Visualforce page;
 * send the emails;
 * provide errors back to the internal user;
-* create Stay In Touch records;
+* ~~create Stay In Touch records;~~
 * and optionally to create Tasks for the Contacts;
 * and optionally to bcc the user on one of the emails.
 
@@ -145,6 +146,7 @@ Requirements:
 ## Visualforce Page - MSIT_RespondAndSubmit
 Requirements:
 * External User Reviews, Updates, and Submits Changes
+
 If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
 * Advises changes will be notified to the internal user’s email
 * Displays a list of fields with values
@@ -152,14 +154,15 @@ If the recipient indicates no changes, they should be shown a web page with a th
 * Allows them to submit the changes
 * Shows them the thank you message
 
-## Batch Apex - MSIT_Data_Delete
+~~## Batch Apex - MSIT_Data_Delete
 Requirements:
 * System Cleans Up Data
+
 Batch Apex is needed that will:
 * delete all Processed SIT records
 * delete all Pending records older than a custom setting number of days value
 * delete all Unanswered records older than a custom setting number of days value
-* email (per a custom setting email value) a summary of the job  
+* email (per a custom setting email value) a summary of the job~~
 
 ## Custom Setting - Mass Stay In Touch Settings
 Requirements
@@ -187,15 +190,6 @@ This section is intended to cover the deployment of the solution into Production
 
 ## AppExchange Package Installation
 The MSIT functionality will be installed into Sandbox and Production orgs via the AppExchange.
-
-# Document Governance
-## Document Change Control Log
-Note: the version of this document is intended to be synchronised with the current “release” of the system.
-
-Date | Author | Release  | Change Reference
---- | --- | --- | ---
-14 January 2014 >> 23 April 2014 | Manu Erwin | 0.1 >> 0.4 | Working draft
-14 March 2015 | Manu Erwin | 0.5 | Solution change - Removing custom object for Stay In Touch Requests
 
 ## Contributors, Reviewers, and Approvers
 * Manu Erwin - Senior Program Architect - salesforce.com
