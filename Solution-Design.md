@@ -44,12 +44,6 @@ If the recipient advises no changes, the internal user should be notified by ema
 Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email suffices to notify that changes were made.
 Note: track the changes via either field history or chatter tracking.
 
-~~## EPIC - System Cleans Up Data
-The system should be able to remove SIT records that are no longer needed in accordance with the organisations data storage policies. Note: This process should be built last or not at all as the removal of data from the system can certainly be achieved in other ways.~~
-
-~~## EPIC - Security
-Only the System Admin Profile should be allowed to Create, Edit, and Delete SIT records.~~
-
 # Security and Access
 Salesforce controls data visibility and functional access through configuration of five main sharing and security components.
 No implementation considerations.
@@ -124,7 +118,6 @@ An Apex Class (for use as an Extension Controller) is needed to:
 * support the Visualforce page;
 * send the emails;
 * provide errors back to the internal user;
-* ~~create Stay In Touch records;~~
 * and optionally to create Tasks for the Contacts;
 * and optionally to bcc the user on one of the emails.
 
@@ -154,16 +147,6 @@ If the recipient indicates no changes, they should be shown a web page with a th
 * Allows them to submit the changes
 * Shows them the thank you message
 
-~~## Batch Apex - MSIT_Data_Delete~~
-~~Requirements:~~
-~~* System Cleans Up Data~~
-
-~~Batch Apex is needed that will:~~
-~~* delete all Processed SIT records~~
-~~* delete all Pending records older than a custom setting number of days value~~
-~~* delete all Unanswered records older than a custom setting number of days value~~
-~~* email (per a custom setting email value) a summary of the job~~
-
 ## Custom Setting - Mass Stay In Touch Settings
 Requirements
 * Internal User Adjusts Email and Sends
@@ -192,4 +175,4 @@ This section is intended to cover the deployment of the solution into Production
 The MSIT functionality will be installed into Sandbox and Production orgs via the AppExchange.
 
 ## Contributors, Reviewers, and Approvers
-* Manu Erwin - Senior Program Architect - salesforce.com
+* Manu Erwin
