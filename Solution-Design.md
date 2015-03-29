@@ -154,15 +154,15 @@ If the recipient indicates no changes, they should be shown a web page with a th
 * Allows them to submit the changes
 * Shows them the thank you message
 
-~~## Batch Apex - MSIT_Data_Delete
-Requirements:
-* System Cleans Up Data
+~~## Batch Apex - MSIT_Data_Delete~~
+~~Requirements:~~
+~~* System Cleans Up Data~~
 
-Batch Apex is needed that will:
-* delete all Processed SIT records
-* delete all Pending records older than a custom setting number of days value
-* delete all Unanswered records older than a custom setting number of days value
-* email (per a custom setting email value) a summary of the job~~
+~~Batch Apex is needed that will:~~
+~~* delete all Processed SIT records~~
+~~* delete all Pending records older than a custom setting number of days value~~
+~~* delete all Unanswered records older than a custom setting number of days value~~
+~~* email (per a custom setting email value) a summary of the job~~
 
 ## Custom Setting - Mass Stay In Touch Settings
 Requirements
