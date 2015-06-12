@@ -10,3 +10,5 @@ Max \# of emails | 100 email addresses per email | 250 record ids per email | Ma
 Change stay in touch note | User can change this on the Visualforce page, although a bit more work for the html version | User cannot change on page, would need to change email template | User being able to change on the page is best.
 
 Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text, however user experience is really important.
+
+Also per documentation, the daily limit for emails sent through Workflow Email Alerts is 1,000 per standard Salesforce license per organization. The overall organization limit is 2,000,000. This limit applies to emails sent through email alerts in workflow rules, approval processes, flows, processes, or the REST API.
