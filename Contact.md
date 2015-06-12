@@ -64,17 +64,6 @@ An Apex Class (for use as an Extension Controller) is needed to:
 * and optionally to create Tasks for the Contacts;
 * and optionally to bcc the user on one of the emails.
 
-### Single vs Mass Email Considerations
-Area | Single Email | Mass Email | Comments |
---- | ---           | ---        | ---
-Max \# of emails | 100 email addresses per email | 250 record ids per email | You can send single or mass email to a maximum of 1,000 external email addresses per day per organization based on Greenwich Mean Time (GMT). The maximum number of external addresses you can include in each mass email depends on your edition. |
-Change stay in touch note | User can change, however this requires coding the plain text and html email message | User cannot change on page, would need to change email template | Email template is better as configuration, however downside that Stay In Touch note not customisable per user.
-
-Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text.
-
-#### Feature enhancement
-* Allow user to make and choose their own templates
-
 ## Force.com Site - Mass Stay In Touch
 Requirements:
 * External User Reviews, Updates, and Submits Changes
