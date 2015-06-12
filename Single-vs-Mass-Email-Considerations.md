@@ -9,4 +9,4 @@ Area | Single Email | Mass Email | Comments |
 Max \# of emails | 100 email addresses per email | 250 record ids per email | Mass email handles the 200 records from List View, however may be able to cater for this with a standard set controller if more than 100 chosen. |
 Change stay in touch note | User can change this on the Visualforce page, although a bit more work for the html version | User cannot change on page, would need to change email template | User being able to change on the page is best.
 
-Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text, however user experience trumps this.
+Fastest and more maintainable solution is to use an email template as it provides configuration solution for html and plain text, however user experience is really important.
