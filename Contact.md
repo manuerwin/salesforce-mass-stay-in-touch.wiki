@@ -1,5 +1,5 @@
 # Contact
-Contacts are records of information about the people with whom an organisation interacts with.
+Contacts are records of information about the people with whom an organisation interacts with. This section covers all the implementation details and considerations for Contacts.
 
 ## Record Types and Page Layouts
 No Contact record types are needed for MSIT functionality.
