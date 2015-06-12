@@ -101,13 +101,13 @@ Note: they can be updated by a system admin once installed in the target org.
 ## Key Design Decisions
 In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record;
 * Last MSIT Request Result (picklist) - Notification workflow to the requesting user is based on values of this field.
-* Last MSIT Sent Datetime
-* Last MSIT Response Datetime
+~~* Last MSIT Sent Datetime~~
+~~* Last MSIT Response Datetime~~
 
 ## Visualforce Page - MSIT_AdjustEmailAndSend
 Requirements:
 * Internal User Adjusts Email Content and Sends
-Obtain email template id from Custom Setting “Mass Stay In Touch Settings”.
+* Obtain email template id from Custom Setting “Mass Stay In Touch Settings”.
 
 ## Apex Class - MSIT_AdjustEmailAndSend_ExCon
 Requirements
