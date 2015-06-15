@@ -1,1 +1,4 @@
 Per documentation, the daily limit for emails sent through Workflow Email Alerts is 1,000 per standard Salesforce license per organization. The overall organization limit is 2,000,000. This limit applies to emails sent through email alerts in workflow rules, approval processes, flows, processes, or the REST API.
+
+Note: The limit restriction is based on activity in the 24-hour period starting and ending at midnight GMT. Adding or removing a user license immediately adjusts the limit's total. If you send an email alert to a group, every recipient in that group counts against your daily workflow email limit.
+After your organization has reached its daily workflow email limit, any emails in the workflow queue left over and not sent that day are discarded. **Salesforce doesn't try to resend them later.**
