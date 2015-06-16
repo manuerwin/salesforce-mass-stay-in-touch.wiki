@@ -1,4 +1,5 @@
 * [Home](https://github.com/manuerwin/salesforce-mass-stay-in-touch/wiki)
 * [Contact](https://github.com/manuerwin/salesforce-mass-stay-in-touch/wiki/Contact)
     * [Email Considerations](https://github.com/manuerwin/salesforce-mass-stay-in-touch/wiki/Email-Considerations)
+* [Stay in Touch (Custom)] (https://github.com/manuerwin/salesforce-mass-stay-in-touch/wiki/Stay-In-Touch-(custom))
 * [Security and Access, AppExchange, and Delivery](https://github.com/manuerwin/salesforce-mass-stay-in-touch/wiki/Security-and-Access,-AppExchange,-and-Delivery)
