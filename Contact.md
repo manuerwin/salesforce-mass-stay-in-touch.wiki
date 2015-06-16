@@ -1,4 +1,4 @@
-# Contact
+# Object Overview
 Contacts are records of information about the people with whom an organisation interacts with. This section covers all the implementation details and considerations for Contacts.
 
 ## Record Types and Page Layouts
@@ -43,56 +43,9 @@ Note: they can be updated by a system admin once installed in the target org.
 
 ## Key Design Decisions
 In order to facilitate reporting and MSIT List View usage, a small number of MSIT custom fields are needed on the Contact record;
-* Last MSIT Request Result (picklist) - Notification workflow to the requesting user is based on values of this field.
-* ~~Last MSIT Sent Datetime~~
-* ~~Last MSIT Response Datetime~~
-
-## Visualforce Page - MSIT_AdjustEmailAndSend
-Requirements:
-* Internal User Adjusts Email Content and Sends
-* Obtain email template id from Custom Setting “Mass Stay In Touch Settings”.
-
-## Apex Class - MSIT_AdjustEmailAndSend_ExCon
-Requirements
-* Internal User Adjusts Email Content and Sends
-* External User Reviews Email Message
-
-An Apex Class (for use as an Extension Controller) is needed to:
-* support the Visualforce page;
-* send the emails;
-* provide errors back to the internal user;
-* and optionally to create Tasks for the Contacts;
-* and optionally to bcc the user on one of the emails.
-
-## Force.com Site - Mass Stay In Touch
-Requirements:
-* External User Reviews, Updates, and Submits Changes
-
-## Visualforce Page - MSIT_RespondAndSubmit
-Requirements:
-* External User Reviews, Updates, and Submits Changes
-
-If the recipient indicates no changes, they should be shown a web page with a thank you message. If however they have indicated that changes are needed, they should be shown a web page that:
-* Advises changes will be notified to the internal user’s email
-* Displays a list of fields with values
-* Allows them to enter a message to the internal user
-* Allows them to submit the changes
-* Shows them the thank you message
-
-## Custom Setting - Mass Stay In Touch Settings
-Requirements
-* Internal User Adjusts Email and Sends
-
-Custom Setting Name: Mass Stay In Touch Settings
-
-Field Name | Field Type | Value | Required | Notes
---- | --- | --- | --- | ---
-Create Activity Record | Checkbox | False (Default) | N | If value is true, forces creation of related Stay In Touch activity records
-Email Template Id | Text (18) | N/A | Y | Contains the Id of the email template used
-
-## Key Design Decisions
-### Option (Discarded): Visualforce Page
-Visualforce page using the Standard Set Controller and List Views to facilitate multi record selection. This option has been discarded as unnecessary customisation work when the same solution can be achieved with declarative functionality.
+* Last MSIT Request Result (picklist) - Notification workflow to the requesting user (Contact owner) is based on values of this field.
+* Last MSIT Sent Datetime
+* Last MSIT Response Datetime
 
 ### Volume Consideration
 Using Apex single emails can be sent to a maximum of 1,000 external email addresses per day based on Greenwich Mean Time (GMT), and 100 emails can be sent per SingleEmailMessage.
