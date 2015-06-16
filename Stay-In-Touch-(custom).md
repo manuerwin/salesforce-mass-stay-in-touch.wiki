@@ -1,13 +1,19 @@
 # Object Overview
 Custom object. The Stay In Touch custom object contains all information pertaining to a specific Stay In Touch request by a user to a Contact.
 
+## Object Definition
+* Label (plural): Stay In Touch Request (Stay In Touch Requests)
+* Record Name: Stay In Touch Ref as a Autonumber data type with display format of SIT-{0}
+* Optional Features: Allow Reports, Disallow Activities, Track Field History, Allow in Chatter Groups
+* Object Classification: Enterprise Application object (Allow Sharing, Allow Bulk API Access, Allow Streaming API Access)
+
 ## Record Types and Page Layouts
 No record types are needed for the default installation and a single page layout suffices to show all needed information.
 
 ## Security and Sharing
 The OWD for Stay In Touch records is Controlled by the Parent object (Contact) and inherits from the role and criteria­ based sharing rules that apply to the parent record.
 
-Note: Only System Admin profiles should have access to this custom object as normal users will interact with this functionality via Visualforce.
+Note: It is recommended that only System Admin profiles should have access to this custom object as normal users will interact with this functionality via Visualforce.
 
 ## Validation Rules
 XXX
@@ -19,13 +25,12 @@ Requirements:
 ### Workflow Rules
 Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action
 --- | --- | --- | --- | ---
-Stay In Touch – no changes | Evaluate the rule when a record is created, and any time it’s edited to subsequently meet criteria | “Last MSIT Request Result” field equals “No Change” | If the recipient advises no changes, the internal user should be notified by email that no changes were made. | Email Alert - “Mass Stay In Touch - notify Contact Owner no changes made”
+XXX | XXX | XXX | XXX | XXX
 
 ### Workflow Actions - Email Alerts
 Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
-Mass Stay In Touch - notify Contact Owner changes made | Current User's email address | Contact Owner | Stay In Touch – notify changes
-Mass Stay In Touch - notify Contact Owner no changes made | Current User's email address | Contact Owner | Stay In Touch – notify no change
+XXX | XXX | XXX | XXX
 
 ### Email Templates
 The following simple text email templates have been created to
@@ -51,8 +56,8 @@ An Apex Class (for use as an Extension Controller) is needed to:
 * support the Visualforce page;
 * create the child Stay In Touch records;
 * provide errors back to the internal user;
-* ~~and optionally to create Tasks for the Contacts;~~
-* ~~and optionally to bcc the user on one of the emails.~~
+* ~~and optionally to create Tasks for the Contacts;~~ Now to be handled by Process Builder
+* ~~and optionally to bcc the user on one of the emails.~~ See issue #20 (https://github.com/manuerwin/salesforce-mass-stay-in-touch/issues/20)
 
 ## Force.com Site - Mass Stay In Touch
 Requirements:
