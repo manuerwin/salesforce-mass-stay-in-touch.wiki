@@ -83,7 +83,6 @@ Custom Setting Name: Mass Stay In Touch Settings
 Field Name | Field Type | Value | Required | Notes
 --- | --- | --- | --- | ---
 Create Activity Record | Checkbox | False (Default) | N | If value is true, forces creation of related Stay In Touch activity records
-Email Template Id | Text (18) | N/A | Y | Contains the Id of the email template used
 
 ## Key Design Decisions
 ### Option (Discarded): Visualforce Page
