@@ -44,12 +44,12 @@ Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
 Mass Stay In Touch - Send Stay In Touch Request to Contact | Current User's email address | Related Contact: Contact | Mass Stay In Touch - Contact Template - NO NOT DELETE
 
-### Process Builder Update Records
-Update the master Contact 'Last MSIT Sent Datetime' field with the current date time.
-
 ### Email Templates
 The following simple text email template has been created to facilitate the MSIT functionality:
 * Mass Stay In Touch - Contact Template - NO NOT DELETE
+
+### Process Builder Update Records
+Update the master Contact 'Last MSIT Sent Datetime' field with the current date time.
 
 Note: it can be updated by a system admin once installed in the target org.
 
