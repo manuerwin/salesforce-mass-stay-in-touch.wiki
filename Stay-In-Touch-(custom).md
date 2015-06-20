@@ -22,22 +22,34 @@ XXX
 Requirements:
 * XXX
 
-### Workflow Rules
-Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action
+### Process Builder
+Process Name | Object | Start the process? | Recursion? | Description
 --- | --- | --- | --- | ---
-XXX | XXX | XXX | XXX | XXX
+MSIT - Send Stay In Touch email and create SIT Task | Stay In Touch Request | Only when a record is created | No recursion | Upon creation of custom Stay In Touch Request record, send an email to the Contact, create a Task to record the details, and stamp parent Contact fields with current date time and status values.
+
+### Process Builder Actions
+The Create SIT Task (on the Task object) is used by the above process with the following object variables being set
+
+Field | Type | Value
+--- | --- | ---
+Due Date Only | Formula | TODAY()
+Description | Reference | TBA
+Assigned To ID | Reference | TBA
+Priority | Picklist | Normal
+Status | Picklist | Completed
+Subject | Formula | TBA
+Name ID | Reference | TBA
 
 ### Workflow Actions - Email Alerts
 Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
-XXX | XXX | XXX | XXX
+Send Stay In Touch Request to Contact | XXX | XXX | XXX
 
 ### Email Templates
-The following simple text email templates have been created to
-facilitate the MSIT functionality:
-* XXX
+The following simple text email template has been created to facilitate the MSIT functionality:
+* Mass Stay In Touch - Contact Template - NO NOT DELETE
 
-Note: they can be updated by a system admin once installed in the target org.
+Note: it can be updated by a system admin once installed in the target org.
 
 ## Key Design Decisions
 XXX
