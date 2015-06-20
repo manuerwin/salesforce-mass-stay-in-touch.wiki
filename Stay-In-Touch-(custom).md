@@ -33,17 +33,17 @@ The Create SIT Task (on the Task object) is used by the above process with the f
 Field | Type | Value
 --- | --- | ---
 Due Date Only | Formula | TODAY()
-Description | Reference | TBA
-Assigned To ID | Reference | TBA
+Description | Reference | XXX
+Assigned To ID | Reference | XXX
 Priority | Picklist | Normal
 Status | Picklist | Completed
-Subject | Formula | TBA
-Name ID | Reference | TBA
+Subject | Formula | XXX
+Name ID | Reference | XXX
 
 ### Workflow Actions - Email Alerts
 Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
-Send Stay In Touch Request to Contact | XXX | XXX | XXX
+Mass Stay In Touch - Send Stay In Touch Request to Contact | Current User's email address | Related Contact: Contact | Mass Stay In Touch - Contact Template - NO NOT DELETE
 
 ### Email Templates
 The following simple text email template has been created to facilitate the MSIT functionality:
