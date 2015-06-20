@@ -39,10 +39,13 @@ Status | Picklist | Completed
 Subject | Formula | Stay In Touch.Subject
 Name ID | Reference | Contact Id
 
-### Workflow Actions - Email Alerts
+### Process Builder Email Alerts
 Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
 Mass Stay In Touch - Send Stay In Touch Request to Contact | Current User's email address | Related Contact: Contact | Mass Stay In Touch - Contact Template - NO NOT DELETE
+
+### Process Builder Update Records
+Update the master Contact 'Last MSIT Sent Datetime' field with the current date time.
 
 ### Email Templates
 The following simple text email template has been created to facilitate the MSIT functionality:
