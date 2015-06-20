@@ -25,20 +25,19 @@ Requirements:
 ### Process Builder
 Process Name | Object | Start the process? | Recursion? | Description
 --- | --- | --- | --- | ---
-MSIT - Send Stay In Touch email and create SIT Task | Stay In Touch Request | Only when a record is created | No recursion | Upon creation of custom Stay In Touch Request record, send an email to the Contact, create a Task to record the details, and stamp parent Contact fields with current date time and status values.
+Mass Stay In Touch | Stay In Touch Request | Only when a record is created | No recursion | Upon creation of custom Stay In Touch Request record, send an email to the Contact, create a Task to record the details, and stamp parent Contact fields with current date time and status values.
 
 ### Process Builder Actions
-The Create SIT Task (on the Task object) is used by the above process with the following object variables being set
+The Create SIT Task (on the Task object) is used by the above process with the following object variables being set:
 
 Field | Type | Value
 --- | --- | ---
 Due Date Only | Formula | TODAY()
-Description | Reference | XXX
-Assigned To ID | Reference | XXX
+Assigned To ID | Reference | Contact Owner Id
 Priority | Picklist | Normal
 Status | Picklist | Completed
-Subject | Formula | XXX
-Name ID | Reference | XXX
+Subject | Formula | Stay In Touch.Subject
+Name ID | Reference | Contact Id
 
 ### Workflow Actions - Email Alerts
 Description | From Email Address | Recipients | Email Template
