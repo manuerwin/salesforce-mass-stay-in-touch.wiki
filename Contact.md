@@ -51,6 +51,3 @@ In order to facilitate reporting and MSIT List View usage, a small number of MSI
 * Last MSIT Request Result (picklist) - Notification workflow to the requesting user (Contact owner) is based on values of this field.
 * Last MSIT Sent Datetime
 * Last MSIT Response Datetime
-
-### Volume Consideration
-Using Apex single emails can be sent to a maximum of 1,000 external email addresses per day based on Greenwich Mean Time (GMT), and 100 emails can be sent per SingleEmailMessage.
