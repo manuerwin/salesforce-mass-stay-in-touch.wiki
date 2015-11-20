@@ -42,6 +42,7 @@ The following simple text email templates have been created to
 facilitate the MSIT functionality:
 * Stay In Touch – notify no change (Folder: Mass Stay In Touch Emails)
 * Stay In Touch – notify change (Folder: Mass Stay In Touch Emails)
+* Mass Stay In Touch - Contact Template - NO NOT DELETE (Folder: Mass Stay In Touch Emails)
 
 Note: they can be updated by a system admin once installed in the target org.
 
