@@ -27,11 +27,15 @@ Rule Name | Evaluation Criteria | Rule Criteria | Description | Workflow Action
 Stay In Touch – no changes | Evaluate the rule when a record is created, and any time it’s edited to subsequently meet criteria | “Last MSIT Request Result” field equals “No Change” | If the recipient advises no changes, the internal user should be notified by email that no changes were made. | Email Alert - “Mass Stay In Touch - notify Contact Owner no changes made”
 Stay In Touch – changes made | Evaluate the rule when a record is created, and any time it’s edited to subsequently meet criteria | “Last MSIT Request Result” field equals “Changed” | If changes occurred as a result of a MSIT request, the internal user should be notified by email. | Email Alert - “Mass Stay In Touch - notify Contact Owner changes made”
 
+### Processes (Process Builder)
+The "Mass Stay In Touch" process operates upon creation of a custom Stay In Touch Request record, to send an email to the Contact, create a Task to record the details, and stamp parent Contact fields with current date time and status values.
+
 ### Workflow Actions - Email Alerts
 Description | From Email Address | Recipients | Email Template
 --- | --- | --- | ---
 Mass Stay In Touch - notify Contact Owner changes made | Current User's email address | Contact Owner | Stay In Touch – notify changes
 Mass Stay In Touch - notify Contact Owner no changes made | Current User's email address | Contact Owner | Stay In Touch – notify no change
+Mass Stay In Touch - Send Stay In Touch Request to Contact | Current User's email address | Related Contact: Contact | Mass Stay In Touch - Contact Template - NO NOT DELETE
 
 ### Email Templates
 The following simple text email templates have been created to
