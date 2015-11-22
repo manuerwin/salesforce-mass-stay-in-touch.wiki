@@ -50,3 +50,6 @@ If the recipient advises no changes, the internal user should be notified by ema
 
 Note: unlike the standard Stay In Touch functionality the internal user is not shown an update screen, rather the email notification suffices to notify that changes were made.
 Note: track the changes via either field history or chatter tracking.
+
+# Overview Sequence Diagram
+![](https://github.com/manuerwin/salesforce-mass-stay-in-touch/blob/master/MSIT%20UML.png)
