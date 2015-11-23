@@ -52,4 +52,4 @@ Note: unlike the standard Stay In Touch functionality the internal user is not s
 Note: track the changes via either field history or chatter tracking.
 
 # Overview Sequence Diagram
-![](https://github.com/manuerwin/salesforce-mass-stay-in-touch/blob/master/MSIT%20UML.png)
+![](https://github.com/manuerwin/salesforce-mass-stay-in-touch/blob/master/MSIT_Sequence.png)
